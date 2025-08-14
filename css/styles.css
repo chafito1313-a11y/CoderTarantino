@@ -1,0 +1,92 @@
+/* Reset mínimo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- ESTRUCTURA BÁSICA ---------- */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f6f6f6;   
+  color: #000000;
+}
+
+header {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+header h1 { margin-bottom: 8px; }
+
+/* ---------- MENÚ ---------- */
+nav ul {
+  list-style: none;             
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+nav a {
+  color: #f84444;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+
+/* ---------- CONTENIDO PRINCIPAL ---------- */
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 6px;
+}
+section,
+article { margin-bottom: 60px; } 
+
+/* ---------- IMÁGENES ---------- */
+figure {
+  margin: 20px 0;
+  text-align: center;
+}
+figcaption { margin-top: 8px; font-size: 0.9rem; }
+img { max-width: 100%; height: auto; } 
+
+/* ---------- FORMULARIO ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+label { display: flex; flex-direction: column; font-weight: bold; }
+input,
+textarea {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+/* ---------- BOTÓN ---------- */
+button {
+  background: #b71c1c;
+  color: #fff;
+  border-color: ;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+button:hover { background: #df323b; }   
+
+/* ---------- PIE ---------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #000;
+}
