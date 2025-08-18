@@ -1,90 +1,208 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tarantinomania</title>
-    <meta name="description" content="Tarantinomania: fanpage simple con filmografía y contacto sobre Quentin Tarantino.">
-    <link rel="stylesheet" href="css/styles.css" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  </head>
 
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarantinomania</title>
+  <meta name="description" content="Tarantinomania: fanpage simple con filmografía y contacto sobre Quentin Tarantino.">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <header>
-      <h1>Quentin Tarantino</h1>
-      <p>Director, actor y guionista</p>
-      <nav>
-        <ul>
-          <li><a href="index.html" aria-current="page">Inicio</a></li>
-          <li><a href="filmografia.html">Cinematografía</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-    </header>
+  <style>
+    .slider--full {
+      width: 100vw;
+      height: 100vh;
+      margin-left: calc(50% - 50vw);
+      position: relative;
+    }
 
-    <main>
-      <!-- Alert Bootstrap (componente 1) -->
-      <div class="alert alert-warning alert-dismissible fade show" role="alert">
-        Sitio en construcción (versión estudiante).
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+    .slider--full .viewport {
+      height: 100%;
+      overflow: hidden
+    }
+
+    .slider--full .track {
+      display: flex;
+      height: 100%;
+      transition: transform .4s ease
+    }
+
+    .slider--full .slide {
+      min-width: 100%;
+      height: 100%
+    }
+
+    .slider--full .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .slider--full .nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, .55);
+      color: #fff;
+      border: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      cursor: pointer
+    }
+
+    .slider--full .prev {
+      left: 12px
+    }
+
+    .slider--full .next {
+      right: 12px
+    }
+
+    .slider--full .dots {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 8px
+    }
+
+    .slider--full .dots button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 0;
+      background: #bbb;
+      cursor: pointer
+    }
+
+    .slider--full .dots button.active {
+      background: #fff
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Quentin Tarantino</h1>
+    <p>Director, actor y guionista</p>
+    <nav>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="filmografia.html">Cinematografía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Hola! Bienvenido a las mejores peliculas de Quentin Tarantino</h2>
+      <p>
+        Quentin Tarantino es un director y guionista reconocido por sus
+        diálogos intensos, narrativas no lineales y homenajes a la cultura pop.
+        En esta web encontrarás su filmografía destacada y un formulario de contacto
+        para fans.
+      </p>
+
+    </section>
+
+    <!-- SLIDER fullscreen (reemplazá MMMMMMM por tus rutas) -->
+    <div class="slider slider--full">
+      <button class="nav prev" aria-label="Anterior">‹</button>
+
+      <div class="viewport">
+        <div class="track">
+          <div class="slide">
+            <img src="img/slider_jackie.jpg" alt="Imagen 1">
+          </div>
+          <div class="slide">
+            <img src="img/slider_odiados.jpg" alt="Imagen 2">
+          </div>
+          <div class="slide">
+            <img src="img/slider_perros.jpg" alt="Imagen 3">
+          </div>
+          <div class="slide">
+            <img src="img/slider_pulp.jpg" alt="Imagen 4">
+          </div>
+        </div>
       </div>
 
-      <section>
-        <h2>Bienvenido</h2>
-        <p>
-          Quentin Tarantino es un director y guionista reconocido por sus
-          diálogos intensos, narrativas no lineales y homenajes a la cultura pop.
-          En esta web encontrarás su filmografía destacada y un formulario de contacto
-          para fans.
-        </p>
+      <button class="nav next" aria-label="Siguiente">›</button>
+      <div class="dots"></div>
+    </div>
 
-        <!-- Botón que abre el modal -->
-        <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modalPulp">
-          Ver tráiler de Pulp Fiction
-        </button>
+    <section>
+      <h2>Dato Curioso</h2>
+      <p>
+        Antes de dedicarse al cine, Tarantino trabajó en un videoclub, donde
+        descubrió miles de películas que inspirarían su estilo.
+      </p>
+    </section>
+  </main>
 
-        <figure>
-          <img
-            src="img/retrato-de-quentin-tarantino.jpg" alt="Retrato de Quentin Tarantino"
-               />
-        </figure>
-      </section>
+  <footer>
+    <small>Proyecto CoderHouse - Jafet Ibañez · 2025</small>
+    <a href="https://www.instagram.com/chafitoo/?hl=es">Instagram</a>
+  </footer>
 
-      <section>
-        <h2>Dato Curioso</h2>
-        <p>
-          Antes de dedicarse al cine, Tarantino trabajó en un videoclub, donde
-          descubrió miles de películas que inspirarían su estilo.
-        </p>
-      </section>
-    </main>
-
-    <footer>
-      <small>Proyecto CoderHouse - Jafet Ibañez · 2025</small>
-      <a href="https://www.instagram.com/chafitoo/?hl=es">Instagram</a>
-    </footer>
-
-    <!-- Modal Bootstrap (componente 2) -->
-    <div class="modal fade" id="modalPulp" tabindex="-1" aria-hidden="true">
-      <div class="modal-dialog modal-lg">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h5 class="modal-title">Pulp Fiction (tráiler)</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
-          </div>
-          <div class="modal-body">
-            <!-- wrapper simple para que el video escale bien si ya tenés estilos -->
-            <div style="position:relative; aspect-ratio:16/9;">
-              <iframe style="position:absolute; inset:0; width:100%; height:100%; border:0;"
-                      src="https://www.youtube.com/embed/s7EdQ4FqbhY"
-                      title="Pulp Fiction Trailer" allowfullscreen></iframe>
-            </div>
+  <!-- Modal Bootstrap -->
+  <div class="modal fade" id="modalPulp" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Pulp Fiction (tráiler)</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div style="position:relative; aspect-ratio:16/9;">
+            <iframe style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+              src="https://www.youtube.com/embed/s7EdQ4FqbhY" title="Pulp Fiction Trailer" allowfullscreen></iframe>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
+  <!-- JS slider -->
+  <script>
+    (function () {
+      const slider = document.querySelector('.slider--full');
+      const track = slider.querySelector('.track');
+      const slides = Array.from(track.children);
+      const prev = slider.querySelector('.prev');
+      const next = slider.querySelector('.next');
+      const dotsC = slider.querySelector('.dots');
+
+      let i = 0;
+
+      slides.forEach((_, idx) => {
+        const b = document.createElement('button');
+        b.addEventListener('click', () => goTo(idx));
+        dotsC.appendChild(b);
+      });
+
+      function goTo(n) {
+        i = (n + slides.length) % slides.length;
+        track.style.transform = `translateX(-${i * 100}%)`;
+        [...dotsC.children].forEach((b, idx) => b.classList.toggle('active', idx === i));
+      }
+
+      prev.addEventListener('click', () => goTo(i - 1));
+      next.addEventListener('click', () => goTo(i + 1));
+
+      goTo(0);
+
+      
+    })();
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
 </html>
