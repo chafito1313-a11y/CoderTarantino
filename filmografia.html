@@ -2,96 +2,110 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Filmografía – Tarantinomania</title>
-    <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filmografía – Tarantinomania</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Estilo mínimo para videos responsivos (sin tocar tu CSS global) -->
+  <style>
+    .video{position:relative;aspect-ratio:16/9}
+    .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  </style>
 </head>
 
 <body>
-    <header>
-        <h1>Filmografía Destacada</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="filmografia.html">Cinematografía</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header>
+    <h1>Filmografía Destacada</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="filmografia.html" aria-current="page">Cinematografía</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <main>
-        <section>
-            <h2>Películas</h2>
+  <main>
+    <section>
+      <h2>Películas</h2>
 
-            <!-- PULP FICTION -->
-            <article class="pelicula">
-                <h3>Pulp Fiction (1994)</h3>
+      <!-- PULP FICTION -->
+      <article class="pelicula">
+        <h3>Pulp Fiction (1994)</h3>
 
-                <figure>
-                    <img src="img/pulpfiction-poster.jpg" alt="Pulp Fiction poster" width="220" />
-                    <figcaption>Pulp Fiction (1994)</figcaption>
-                </figure>
+        <figure>
+          <img src="img/pulpfiction-poster.jpg" alt="Pulp Fiction poster" width="220" />
+          <figcaption>Pulp Fiction (1994)</figcaption>
+        </figure>
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, officiis?
-                    Architecto illo rerum quas qui impedit dicta aliquam inventore ullam aperiam
-                    assumenda dolorum corporis ad? Maxime magnam pariatur assumenda quia!
-                </p>
+        <p>
+          En Los Ángeles, las vidas de dos sicarios (Vincent y Jules), un boxeador en fuga (Butch) y el jefe
+          criminal Marsellus Wallace —junto a su esposa Mia— se cruzan en una narrativa no lineal de humor
+          negro, violencia pop y segundas oportunidades.
+          Dato curioso:
+          El contenido del maletín nunca se revela: Tarantino lo concibió como un MacGuffin. El brillo dorado
+          se logró con una luz dentro del estuche, alimentando teorías (como “el alma de Marsellus”).
+        </p>
 
-                <h4>Tráiler</h4>
-                <iframe src="https://www.youtube.com/embed/s7EdQ4FqbhY" title="Pulp Fiction Trailer"
-                    allowfullscreen></iframe>
-            </article>
+        <h4>Tráiler</h4>
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/s7EdQ4FqbhY" title="Pulp Fiction Trailer" allowfullscreen></iframe>
+        </div>
+      </article>
 
-            <!-- KILL BILL VOL. 1 -->
-            <article class="pelicula">
-                <h3>Kill Bill Vol. 1 (2003)</h3>
+      <!-- KILL BILL VOL. 1 -->
+      <article class="pelicula">
+        <h3>Kill Bill Vol. 1 (2003)</h3>
 
-                <figure>
-                    <img src="img/kill_bill_poster.jpg" alt="Kill Bill Vol. 1 poster" width="220" />
-                    <figcaption>Kill Bill Vol. 1 (2003)</figcaption>
-                </figure>
+        <figure>
+          <img src="img/kill_bill_poster.jpg" alt="Kill Bill Vol. 1 poster" width="220" />
+          <figcaption>Kill Bill Vol. 1 (2003)</figcaption>
+        </figure>
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo dignissimos
-                    alias eligendi saepe natus soluta ratione recusandae. Vitae laborum beatae
-                    odit! Provident facilis culpa harum, soluta ipsam ab dolor alias!
-                </p>
+        <p>
+          Tras despertar de un coma de cuatro años, La Novia (Uma Thurman) emprende una venganza implacable
+          contra su antiguo clan de asesinos y su jefe, Bill. A lo largo de dos volúmenes, Tarantino fusiona
+          artes marciales, western y cine de explotación en una ópera de violencia estilizada y determinación
+          absoluta.
+          Dato curioso:
+          El traje amarillo de La Novia es un homenaje directo al mono que Bruce Lee usa en Game of Death.
+        </p>
 
-                <h4>Tráiler</h4>
-                <iframe src="https://www.youtube.com/embed/WTt8cCIvGYI?si=mgzu_3bKvZt8TXCq" 
-                title="Kill Bill 1"
-                    allowfullscreen>
-                </iframe>
-            </article>
+        <h4>Tráiler</h4>
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/WTt8cCIvGYI?si=mgzu_3bKvZt8TXCq" title="Kill Bill 1" allowfullscreen></iframe>
+        </div>
+      </article>
 
-            <!-- BASTARDOS SIN GLORIA -->
-            <article class="pelicula">
-                <h3>Bastardos sin gloria (2009)</h3>
+      <!-- BASTARDOS SIN GLORIA -->
+      <article class="pelicula">
+        <h3>Bastardos sin gloria (2009)</h3>
 
-                <figure>
-                    <img src="img/malditos_bastardos.jpg" alt="Inglourious Basterds poster" width="220" />
-                    <figcaption>Bastardos sin gloria (2009)</figcaption>
-                </figure>
+        <figure>
+          <img src="img/malditos_bastardos.jpg" alt="Inglourious Basterds poster" width="220" />
+          <figcaption>Bastardos sin gloria (2009)</figcaption>
+        </figure>
 
-                <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, quibusdam
-                    fugiat accusamus quia sit assumenda ipsum voluptatem velit dolorum cum
-                    voluptas quo voluptatum? Cumque odio non similique perspiciatis delectus
-                    dignissimos?
-                </p>
+        <p>
+          En la Francia ocupada, un comando de soldados judíos estadounidenses caza nazis mientras una joven
+          dueña de un cine planea su venganza. Todo converge en un final incendiario.
+          Dato curioso:
+          Christoph Waltz (Hans Landa) habla alemán, francés, inglés e italiano en pantalla y ganó el Óscar
+          2010 a Mejor Actor de Reparto por este papel.
+        </p>
 
-                <h4>Tráiler</h4>
-                <iframe src="https://www.youtube.com/embed/KnrRy6kSFF0" title="Inglourious Basterds Trailer"
-                    allowfullscreen></iframe>
-            </article>
-        </section>
-    </main>
+        <h4>Tráiler</h4>
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/KnrRy6kSFF0" title="Inglourious Basterds Trailer" allowfullscreen></iframe>
+        </div>
+      </article>
+    </section>
+  </main>
 
-    <footer>
-        <small>Proyecto CoderHouse – Jafet Ibañez · 2025</small>
-    </footer>
+  <footer>
+    <small>Proyecto CoderHouse - Jafet Ibañez · 2025</small>
+    <a href="https://www.instagram.com/chafitoo/?hl=es">Instagram</a>
+  </footer>
 </body>
 
 </html>
